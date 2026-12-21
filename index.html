@@ -57,26 +57,14 @@
   <link rel="stylesheet" crossorigin href="./assets/index-BpWkge-a.css">
   <style>
     body.toolbar-hidden .toolbar-restore {
-      animation: auto-hide-restore 1.2s ease 4s forwards;
-    }
-    @keyframes auto-hide-restore {
-      to {
-        opacity: 0;
-        pointer-events: none;
-        transform: scale(0.9);
-      }
-    }
-    body.toolbar-hidden .toolbar-restore:focus-visible {
       animation: none;
-      opacity: 1;
+      opacity: 0.82;
       pointer-events: auto;
+      transform: none;
     }
-    @media (hover: hover) {
-      body.toolbar-hidden .toolbar-restore:hover {
-        animation: none;
-        opacity: 1;
-        pointer-events: auto;
-      }
+    body.toolbar-hidden .toolbar-restore:hover,
+    body.toolbar-hidden .toolbar-restore:focus-visible {
+      opacity: 1;
     }
   </style>
 </head>
